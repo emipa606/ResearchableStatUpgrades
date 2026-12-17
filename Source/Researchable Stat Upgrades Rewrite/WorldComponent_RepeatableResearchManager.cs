@@ -13,20 +13,6 @@ public class WorldComponent_RepeatableResearchManager : WorldComponent
     {
     }
 
-    ~WorldComponent_RepeatableResearchManager()
-    {
-        ResetResearchedFactor();
-    }
-
-    private void ResetResearchedFactor()
-    {
-        foreach (var researchProjectDef in DefDatabase<ResearchProjectDef>.AllDefs.Where(def =>
-                     def.IsRepeatableResearch()))
-        {
-            researchedFactor.Add(researchProjectDef, 0);
-        }
-    }
-
     public override void FinalizeInit(bool fromLoad)
     {
         base.FinalizeInit(fromLoad);

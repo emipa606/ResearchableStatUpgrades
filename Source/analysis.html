@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Researchable Stat Upgrades (Continued) analysis</title>
+</head>
+<body>
+<h1>Researchable Stat Upgrades (Continued) analysis</h1>
+<h1 id="quick-wins">Quick Wins</h1>
+<h2 id="highest-priority">Highest Priority</h2>
+<h3 id="issue-1-researchablestatupgrades-crash-after-loading-a-save">Issue 1: ResearchableStatUpgrades - Crash after loading a save</h3>
+<p><strong>Priority:</strong> Highest<br />
+<strong>Title:</strong> ArgumentException in WorldComponent_RepeatableResearchManager finalizer (duplicate key)<br />
+<strong>Implementation Idea:</strong> Ensure that there are no duplicate keys in the <code>WorldComponent_RepeatableResearchManager</code> finalizer. This can be done by checking if the key already exists before adding it to the dictionary.<br />
+<strong>Confidence:</strong> High<br />
+<strong>Source:</strong> Trello card <a href="https://trello.com/c/NUr5FON4">Trello Card</a></p>
+<h2 id="next-priority">Next Priority</h2>
+<h3 id="issue-2-researchablestatupgrades-infinite-loop-game-freeze-when-repeatables-contains-more-than-one-entry">Issue 2: ResearchableStatUpgrades - Infinite loop / game freeze when <code>&lt;repeatables&gt;</code> contains more than one entry</h3>
+<p><strong>Priority:</strong> High<br />
+<strong>Title:</strong> Infinite loop / game freeze when <code>&lt;repeatables&gt;</code> contains more than one entry<br />
+<strong>Implementation Idea:</strong> Ensure that the <code>StatPart_ResearchDependent.TransformValue</code> method does not reuse the outer loop variable in the inner <code>for</code> loop. This can be done by using a separate variable for the inner loop.<br />
+<strong>Confidence:</strong> High<br />
+<strong>Source:</strong> Trello card <a href="https://trello.com/c/Cp2fek6x">Trello Card</a></p>
+<h1 id="semantic-summary-suggestions-no-trello-cards">Semantic-summary suggestions (no Trello cards)</h1>
+<p>None suitable for quick wins based on the provided context.</p>
+<h1 id="deferred-work">Deferred Work</h1>
+<p>None suitable for deferred work based on the provided context.</p>
+
+</body>
+</html>
